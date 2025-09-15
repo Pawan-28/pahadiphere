@@ -1,0 +1,23 @@
+@import "tailwindcss";
+@import "tw-animate-css";
+
+
+
+
+@import 'react-datepicker/dist/react-datepicker.css';
+.swiper-button-prev,
+  .swiper-button-next {
+    color: #db2777 !important; /* Tailwind pink-600 */
+    width: 40px;
+    height: 40px;
+  }
+
+  .swiper-button-prev::after,
+  .swiper-button-next::after {
+    font-size: 30px; /* Resize the arrow icon */
+    font-weight: bold;
+  }
+
+
+
+
