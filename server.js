@@ -10,7 +10,7 @@ const mongoose = require('mongoose'); // mongoose for ObjectId
 const dev = process.env.NODE_ENV !== 'production';
 console.log(process.env.NODE_ENV, 'dev==========');
 
-const port = process.env.PORT || 3000;
+const port = process.env.PORT || 3001;
 const hostname = dev ? 'localhost' : process.env.NEXT_PUBLIC_DEV_SERVER;
 // const hostPort = dev ? `http://${hostname}:${port}` : `https://${process.env.NEXT_PUBLIC_DEV_SERVER}`;
 const hostPort = 'https://pahadiphere.com';
